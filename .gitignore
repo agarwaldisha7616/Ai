@@ -8,6 +8,9 @@ venv/
 # Generated files
 *.tsv
 
+# Documentation (exclude notes)
+notes.md
+
 # Python cache
 __pycache__/
 *.pyc
